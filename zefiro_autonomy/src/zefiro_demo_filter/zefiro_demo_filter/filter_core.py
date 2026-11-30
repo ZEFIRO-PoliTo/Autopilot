@@ -25,6 +25,6 @@ def vote_clearance(
 
     if len(best_group) >= 2:
         avg = sum(best_group) / len(best_group)
-        return round(avg, 2), len(best_group), total, 'consenso'
+        return round(avg, 2), len(best_group), total, 'agreed'
 
-    return round(min(valid), 2), 1, total, 'nessun_consenso'
+    return -1, 0, total, 'mismatch'
