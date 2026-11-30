@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+    <name>zefiro_demo_filter</name>
+    <version>0.1.0</version>
+    <description>Demo con filtro di voto ridondante su 3 sensori di distanza</description>
+    <maintainer email="team@zefiro.local">Zefiro Autonomy Team</maintainer>
+    <license>MIT</license>
+
+    <exec_depend>launch</exec_depend>
+    <exec_depend>launch_ros</exec_depend>
+    <exec_depend>rclpy</exec_depend>
+    <exec_depend>std_msgs</exec_depend>
+    <exec_depend>zefiro_demo</exec_depend>
+    <exec_depend>zefiro_demo_random</exec_depend>
+
+    <test_depend>python3-pytest</test_depend>
+
+    <export>
+        <build_type>ament_python</build_type>
+    </export>
+</package>
